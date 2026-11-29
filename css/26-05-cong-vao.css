@@ -79,6 +79,9 @@ html.gate-on,html.gate-on body{overflow:hidden}
 .auth-form[hidden]{display:none!important}
 .auth-req{display:none}
 .auth.required .auth-req{display:grid;justify-items:center;gap:4px;text-align:center;margin-bottom:16px;padding-bottom:16px;border-bottom:1px solid rgba(43,36,28,.1)}
+/* đầu thẻ đăng nhập đứng yên khi cuộn thẻ (kéo giãn ra sát mép thẻ, che phần cuộn bên dưới) */
+.auth.required .auth-req{position:sticky;top:-26px;z-index:1;margin:-26px -24px 16px;padding:26px 24px 16px;background:#FFFDF8}
+@media (max-width:640px){.auth.required .auth-req{top:-22px;margin:-22px -18px 16px;padding:22px 18px 16px}}
 .auth-req svg{width:40px;height:40px;color:#2B241C}.auth-req b{font-size:18px;font-weight:500}.auth-req span{font-size:13px;color:#6E6253}
 .auth.required{z-index:185}
 .auth.required .auth-x{display:none}
