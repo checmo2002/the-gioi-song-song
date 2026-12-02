@@ -7,7 +7,7 @@
 .auth-by{margin-top:18px;padding-top:14px;border-top:1px solid rgba(43,36,28,.08)}
 .cd-by{margin-top:14px;color:rgba(251,241,220,.6)}
 .cd-by b{color:#F2D08A}
-.nw-sig{display:flex;align-items:center;gap:10px;margin-top:18px}
+.nw-sig{display:flex;align-items:center;gap:10px;margin:0;text-transform:none;letter-spacing:0}
 .nw-sig .nw-mark{width:30px;height:30px}
 .nw-sig span{display:grid;line-height:1.15;font-family:var(--f-body)}
 .nw-sig small{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#7A6E5E}
