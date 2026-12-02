@@ -1,0 +1,14 @@
+/* Thương hiệu NEOWORLD: logo chuẩn (quả cầu sọc + chữ NE∞ORLD, img/logo/, xem docs/thuong-hieu.md), dòng bản quyền ở màn chờ, thẻ đăng nhập, cài đặt, chân trang */
+.nw-mark{flex:none;width:16px;height:16px}
+.nw-logo{flex:none;display:block;width:auto;height:16px}
+.nw-by{display:flex;align-items:center;justify-content:center;gap:7px;margin:0;font-family:var(--f-body);font-size:11px;letter-spacing:.06em;color:#7A6E5E}
+.nw-by b{font-weight:800;letter-spacing:.08em;color:#2B241C}
+.nw-by sup,.nw-sig sup{align-self:flex-start;font-size:.6em;font-weight:700;color:#C8303A;margin-left:-5px}
+.ld-by{text-transform:uppercase;opacity:0;animation:ldFade .8s ease 2s forwards}
+.auth-by{margin-top:18px;padding-top:14px;border-top:1px solid rgba(43,36,28,.08)}
+.cd-by{margin-top:14px;color:rgba(251,241,220,.6)}
+.cd-by b{color:#F2D08A}
+.nw-sig{display:flex;align-items:center;gap:10px;margin:0}
+.nw-sig .nw-logo{height:22px}
+.nw-sig small{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#7A6E5E}
+@media (prefers-reduced-motion:reduce){.ld-by{animation:none;opacity:1}}
