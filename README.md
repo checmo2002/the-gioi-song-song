@@ -26,3 +26,7 @@ python3 tests/hinh-anh.py
 - `docs/do-hoa.md`: chuẩn đồ hoạ, màu, chữ, asset
 - `docs/viec-can-lam.md`: danh sách việc theo đợt
 - `.claude/agents/`: trưởng nhóm, coder, tester
+
+## Bản quyền
+
+© 2026 NEOWORLD. Bảo lưu mọi quyền. Song Song™ là thương hiệu của NEOWORLD. Xem `LICENSE`.

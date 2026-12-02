@@ -15,7 +15,7 @@
  MUC.forEach(function(m){h+='<div class="cd-muc" data-k="'+m.k+'"><div class="cd-hang"><span class="cd-ten"><b>'+m.t+'</b><small>'+m.s+'</small></span>'+
   '<button type="button" class="cd-bat" role="switch" aria-label="'+m.t+'"><i></i></button></div>'+
   '<label class="cd-am"><span class="sr">Âm lượng '+m.t.toLowerCase()+'</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/></svg><input type="range" min="0" max="100" step="1"><output></output></label></div>'});
- h+='<button type="button" class="cd-thu">Nghe thử hiệu ứng</button></div>';
+ h+='<button type="button" class="cd-thu">Nghe thử hiệu ứng</button><p class="nw-by cd-by"><svg class=\"nw-mark\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><path d=\"M0 0H24L32 8V32H0Z\" fill=\"#A8231C\"/><path d=\"M26 0H32V6Z\" fill=\"#E8BF5E\"/><path d=\"M9.5 23V9l13 14V9\" fill=\"none\" stroke=\"#E8BF5E\" stroke-width=\"3\" stroke-linecap=\"square\"/></svg><span>Song Song™ · © 2026 <b>NEOWORLD</b></span></p></div>';
  bg.innerHTML=h;document.body.appendChild(bg);
  function ve(){MUC.forEach(function(m){var el=bg.querySelector('[data-k="'+m.k+'"]'),a=m.api();el.hidden=!a;if(!a)return;
   var on=a.on(),v=Math.round(a.vol()*100),r=el.querySelector('input');el.querySelector('.cd-bat').setAttribute('aria-checked',on?'true':'false');
