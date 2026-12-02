@@ -31,6 +31,8 @@ docs/           Tầm nhìn, bản đồ tính năng, chuẩn đồ hoạ, danh 
 
 Bản đồ file → tính năng: `docs/tinh-nang.md`.
 
+Thương hiệu: Song Song thuộc **NEOWORLD**. Logo chuẩn và dòng bản quyền ở `docs/thuong-hieu.md` — chỉ dùng tệp trong `img/logo/`, không tự vẽ logo.
+
 Không có bước build. Mở bằng một web server tĩnh bất kỳ:
 
 ```
